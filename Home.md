@@ -2,12 +2,10 @@ Welcome to the Dockatron10XD wiki!
  
 Contributors:
 Amy Ridings, M.S.
-
 Jana Whittle, M.S.
-
 Jerome Baudry, PhD
-
 Biological Sciences Department
+***
 
 University of Alabama in Huntsville
 
