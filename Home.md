@@ -4,7 +4,8 @@ Contributors:
 Amy Ridings, M.S.
 Jana Whittle, M.S.
 Jerome Baudry, Ph.D.
-Biological Sciences Department
+
+Biological Sciences Department,
 University of Alabama in Huntsville
 
 ***
